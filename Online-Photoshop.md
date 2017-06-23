@@ -1,2 +1,2 @@
-## Online Photoshop
+## Online Photoshop Tool
   * https://pixlr.com/editor/
